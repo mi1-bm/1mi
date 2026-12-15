@@ -24,3 +24,5 @@ layout: page
   ズレ抜けチェック。
 - [≒slst推定難易度表 譜面分析](https://yamade-bms.github.io/bms-difficulty-estimation-table/estimate/)<br>
   査定ツール。
+- [難易度表まとめカスタムフォルダ生成ツール](https://github.com/mi1-bm/customtable_tool)<br>
+  個人的な欲で作ったツール

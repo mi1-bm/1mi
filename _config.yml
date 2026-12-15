@@ -31,11 +31,6 @@ defaults:
     values:
       layout: page
       section: guides
-  - scope:
-      path: "guide/tools"
-    values:
-      layout: page
-      section: tools
 
 # 公開しないもの（念のため。git管理からも .gitignore で外しています）
 exclude:
