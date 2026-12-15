@@ -13,7 +13,7 @@ title: ホーム
   </a>
   <a class="card" href="{{ '/guide/tools/' | relative_url }}">
     <strong>ツール</strong>
-    <span>ブラウザで使える計算機など</span>
+    <span>beatoraja で使える便利ツール</span>
   </a>
   <a class="card" href="{{ '/guide/links/' | relative_url }}">
     <strong>リンク集</strong>

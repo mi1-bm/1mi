@@ -60,9 +60,5 @@ blockquote { margin: 1em 0; padding: 8px 16px; border-left: 4px solid var(--acce
 .card span { color: var(--muted); font-size: .9rem; }
 
 /* tool form */
-.tool { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; margin: 16px 0; }
-.tool label { display: block; margin: 8px 0 4px; font-size: .95rem; }
-.tool input { width: 100%; max-width: 240px; padding: 6px 10px; font-size: 1rem; border: 1px solid var(--border); border-radius: 6px; background: var(--bg); color: var(--fg); }
-.tool .result { margin-top: 14px; font-size: 1.15rem; font-weight: 700; }
 
 .site-footer { border-top: 1px solid var(--border); color: var(--muted); font-size: .85rem; padding: 16px 0; }
