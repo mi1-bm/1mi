@@ -16,3 +16,7 @@ desktop.ini
 CLAUDE.md
 # ローカル用のスクリプト（D&Dでzip化する a.bat など）
 *.bat
+
+# 手元だけで使うツール（転記ツールなど。URL と合言葉の config.ini も含む）
+_tools/
+__pycache__/
