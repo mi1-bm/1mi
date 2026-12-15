@@ -78,7 +78,12 @@ start "" /abovenormal /wait /b jdk\bin\java.exe ^
 
 ## songdata-updater を使っている場合
 
-`songdata-updater-run.bat` の java も、同じ JDK に変えます。
+songdata-updater は、beatoraja の楽曲データベースの更新（楽曲読み込み）を速くする外部ツールです。
+入手方法や使い方は、作者の方の記事を見てください。
+
+- [beatorajaのDB更新を高速化できるかも知れないツール作った（note / ﾏﾝﾊｯﾀﾝｶﾌｪ）](https://note.com/3935/n/nb55e8ee5c858)
+
+使っている場合は、`songdata-updater-run.bat` の java も同じ JDK に変えます。
 
 ```bat
 @echo off
