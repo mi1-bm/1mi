@@ -1,9 +1,9 @@
 ---
-title: ツール一覧
+title: ツール（自作）
 layout: default
 ---
 
-# ツール一覧
+# ツール（自作）
 
 {% assign tools = site.pages | where: "section", "tools" | where_exp: "p", "p.url != page.url" | sort: "order" %}
 <div class="card-grid">

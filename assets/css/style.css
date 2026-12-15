@@ -59,6 +59,4 @@ blockquote { margin: 1em 0; padding: 8px 16px; border-left: 4px solid var(--acce
 .card strong { display: block; margin-bottom: 4px; }
 .card span { color: var(--muted); font-size: .9rem; }
 
-/* tool form */
 
-.site-footer { border-top: 1px solid var(--border); color: var(--muted); font-size: .85rem; padding: 16px 0; }
