@@ -8,12 +8,12 @@ title: ホーム
 
 <div class="card-grid">
   <a class="card" href="{{ '/guide/guides/' | relative_url }}">
-    <strong>ガイド</strong>
-    <span>導入・設定・スキンなどの手順まとめ</span>
+    <strong>メモ</strong>
+    <span>設定などの手順とか</span>
   </a>
   <a class="card" href="{{ '/guide/tools/' | relative_url }}">
-    <strong>ツール</strong>
-    <span>beatoraja で使える便利ツール</span>
+    <strong>ツール（自作）</strong>
+    <span>個人的な欲で作ったもの</span>
   </a>
   <a class="card" href="{{ '/guide/links/' | relative_url }}">
     <strong>リンク集</strong>

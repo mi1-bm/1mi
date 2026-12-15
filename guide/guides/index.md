@@ -1,9 +1,9 @@
 ---
-title: ガイド一覧
+title: メモ
 layout: default
 ---
 
-# ガイド一覧
+# メモ
 
 {% assign guides = site.pages | where: "section", "guides" | where_exp: "p", "p.url != page.url" | sort: "order" %}
 <div class="card-grid">

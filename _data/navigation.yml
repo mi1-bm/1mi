@@ -3,9 +3,9 @@
 - title: ホーム
   url: /guide/
   exact: true
-- title: ガイド
+- title: メモ
   url: /guide/guides/
-- title: ツール
+- title: ツール（自作）
   url: /guide/tools/
 - title: リンク集
   url: /guide/links/
