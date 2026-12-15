@@ -1,0 +1,48 @@
+# サイト全体の設定
+# ルートの index.html / header.json（いちみ差分の難易度表）はそのまま配信されます。
+# ガイドサイトは /guide/ 以下に出ます → https://mi1-bm.github.io/1mi/guide/
+title: beatoraja お役立ちメモ
+description: beatorajaの導入・設定・スキン・ツールをまとめた非公式ガイド
+lang: ja
+
+baseurl: "/1mi"
+url: "https://mi1-bm.github.io"
+
+github_repo: "https://github.com/mi1-bm/1mi"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+
+permalink: pretty
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: "guide"
+    values:
+      layout: default
+  - scope:
+      path: "guide/guides"
+    values:
+      layout: page
+      section: guides
+  - scope:
+      path: "guide/tools"
+    values:
+      layout: page
+      section: tools
+
+# 公開しないもの（念のため。git管理からも .gitignore で外しています）
+exclude:
+  - secret
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - "*.bat"
+  - CLAUDE.md

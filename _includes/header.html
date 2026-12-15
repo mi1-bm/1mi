@@ -1,0 +1,15 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-title" href="{{ '/guide/' | relative_url }}">{{ site.title }}</a>
+    <nav class="site-nav">
+      {% for item in site.data.navigation %}
+        {% assign active = false %}
+        {% if item.exact %}
+          {% if page.url == item.url %}{% assign active = true %}{% endif %}
+        {% elsif page.url contains item.url %}{% assign active = true %}{% endif %}
+        <a href="{{ item.url | relative_url }}"{% if active %} class="active"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="テーマ切替">◐</button>
+    </nav>
+  </div>
+</header>

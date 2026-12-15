@@ -1,0 +1,16 @@
+# 絶対に公開しないもの
+secret/
+*recovery-codes*
+
+# Jekyll のビルド生成物
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+Gemfile.lock
+
+.DS_Store
+Thumbs.db
+desktop.ini
+CLAUDE.md

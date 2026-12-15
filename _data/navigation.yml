@@ -1,0 +1,14 @@
+# ヘッダーのメニュー。並べ替え・追加はここだけ触ればOK
+# exact: true は「そのURLちょうどのときだけ選択中にする」
+- title: ホーム
+  url: /guide/
+  exact: true
+- title: ガイド
+  url: /guide/guides/
+- title: ツール
+  url: /guide/tools/
+- title: リンク集
+  url: /guide/links/
+- title: いちみ差分表
+  url: /
+  exact: true
