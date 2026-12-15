@@ -1,8 +1,8 @@
 # サイト全体の設定
 # ルートの index.html / header.json（いちみ差分の難易度表）はそのまま配信されます。
 # ガイドサイトは /guide/ 以下に出ます → https://mi1-bm.github.io/1mi/guide/
-title: beatoraja お役立ちメモ
-description: beatorajaの導入・設定・スキン・ツールをまとめた非公式ガイド
+title: 指路鱗備忘録
+description: 主にbeatoraja関係で、メモしておきたいことを残しています。
 lang: ja
 
 baseurl: "/1mi"
