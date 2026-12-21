@@ -2,7 +2,7 @@
 title: beatoraja を Java 25 で動かす
 description: Liberica JDK 25 Full と起動用 bat の設定例
 order: 2
-updated: 2026-12-15
+updated: 2026-12-21
 ---
 
 beatoraja 0.8.9 を、同梱の JRE ではなく **Java 25（LTS）** で動かすための設定例です。
@@ -110,6 +110,26 @@ pause
 
 ## Java 26・27 について
 
-- Java 26 はサポートが終わっています。
-- Java 26 からは、AOT キャッシュ（起動を速くする仕組み）を ZGC と一緒に使えるようになりました。試すなら Java 27 です。
-- 長く同じ設定で使うなら、LTS（長期サポート版）の Java 25 がおすすめです。
+- 長く同じ設定で使うなら、LTS（長期サポート版）の **Java 25 がおすすめ**です。
+- Java 26 はサポートが終わっているので、新しい版を試すなら Java 27 です。
+- Java 26 からは、AOT キャッシュ（起動を速くする仕組み）を ZGC と一緒に使えます。ただし、**0.8.9 より後の開発版の beatoraja では、AOT キャッシュはおすすめしません**（理由は下）。
+
+### 開発版の beatoraja で AOT キャッシュを使わない理由
+
+開発版は、ランチャー（設定画面）とゲーム本体を別々の Java プロセスで起動します。
+
+- `-XX:` で始まるオプションはゲーム側にも引き継がれるので、2つのプロセスが同じキャッシュファイルを使うことになります。
+- 一方、`--enable-native-access` と `--sun-misc-unsafe-memory-access` は引き継がれません。
+- そのため、キャッシュを作ったときと読み込むときでオプションが食い違い、`[error][aot]` と出てキャッシュが無効になることがあります。
+
+AOT キャッシュを使っていた場合は、bat から `-XX:AOTCache=…` を消してください。作った `.aot` ファイルも不要です。
+
+### 開発版で警告が出るとき
+
+ゲーム側で `WARNING: … native access …` のような警告が出る場合は、引き継がれない2つのオプションを java の行から消して、`start` の行より前で環境変数として渡します。環境変数なら両方のプロセスに効きます。
+
+```bat
+set "JDK_JAVA_OPTIONS=--enable-native-access=ALL-UNNAMED,javafx.graphics --sun-misc-unsafe-memory-access=allow"
+```
+
+起動時に `NOTE: Picked up JDK_JAVA_OPTIONS` と出ますが、環境変数を読み込んだというお知らせなので問題ありません。
